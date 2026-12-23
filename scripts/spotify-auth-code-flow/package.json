@@ -8,7 +8,7 @@
   "dependencies": {
     "@hono/node-server": "^2.1.6",
     "dotenv": "^16.4.5",
-    "hono": "^4.13.18",
+    "hono": "^4.13.28",
     "qs": "^6.16.1"
   },
   "devDependencies": {
